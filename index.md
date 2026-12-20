@@ -337,7 +337,7 @@ Two tracks: Civilian First Aid for everyday emergencies, and EMT Training for th
 
 ### Free, Always
 
-No paywalls, no subscriptions. SaveSouls is a nonprofit mission funded entirely by community donations.
+No paywalls, no subscriptions. SaveSouls is a nonprofit mission provided by students, organizations, and Project ARCANE.
 
 ## ♥ Help Us Reach More People
 
