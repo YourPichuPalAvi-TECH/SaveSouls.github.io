@@ -317,6 +317,8 @@ We believe that life-saving knowledge shouldn’t be locked behind expensive cou
 
 **Free** Forever
 
+**Provided by students, organizations, and Project ARCANE**
+
 ## Our Mission
 
 📖
